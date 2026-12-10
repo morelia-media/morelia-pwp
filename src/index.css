@@ -44,6 +44,19 @@
 .kawaii-heart { opacity: 0; animation: kawaii-float 4s ease-out infinite; }
 .kawaii-eyes { animation: kawaii-blink 4s infinite; }
 
+/* sizes: desktop first, then bigger on phones where the picture is small */
+.kawaii-sparkle,
+.kawaii-heart { scale: 1.5; }
+.kawaii-face { scale: 1.2; }
+.kawaii-blush { scale: 1.15; }
+
+@media (max-width: 767px) {
+    .kawaii-sparkle,
+    .kawaii-heart { scale: 2.8; }
+    .kawaii-face { scale: 1.45; }
+    .kawaii-blush { scale: 1.3; }
+}
+
 @keyframes kawaii-blush {
     0%, 100% { opacity: 0.45; }
     50% { opacity: 0.9; }
