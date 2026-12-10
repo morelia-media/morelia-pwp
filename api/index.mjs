@@ -90,7 +90,7 @@ const postRouteHandler = async (request, response) => {
     return response.json({ status: 200, message: 'email sent successfully' })
   } catch (error) {
     console.error(error)
-    return response.json({ status: 500, message: 'internal server error try again later' })
+    return response.json({ status: 500, message: 'internal server error, please try again later' })
   }
 }
 
