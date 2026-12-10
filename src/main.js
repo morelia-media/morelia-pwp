@@ -6,3 +6,7 @@ import { navbar } from './navbar.js'
 
 contactForm()
 navbar()
+
+
+// keeps the copyright year in the footer current
+document.getElementById('footer-year').textContent = new Date().getFullYear()
